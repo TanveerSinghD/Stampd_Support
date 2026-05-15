@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support – Stampd</title>
+  <style>
+    :root {
+      --bg: #f2f2f7;
+      --card: #ffffff;
+      --accent: #007aff;
+      --text-primary: #1c1c1e;
+      --text-secondary: #6e6e73;
+      --radius: 16px;
+      --max-width: 720px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text-primary);
+      padding: 40px 20px 80px;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+
+    .header {
+      margin-bottom: 36px;
+    }
+
+    .header h1 {
+      font-size: 34px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      margin-bottom: 6px;
+    }
+
+    .header .subtitle {
+      font-size: 15px;
+      color: var(--text-secondary);
+    }
+
+    .section {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+
+    .section h2 {
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: var(--text-primary);
+    }
+
+    .section p {
+      font-size: 15px;
+      color: var(--text-secondary);
+      line-height: 1.65;
+    }
+
+    .contact-btn {
+      display: inline-block;
+      margin-top: 14px;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 600;
+      padding: 12px 24px;
+      border-radius: 12px;
+    }
+
+    .contact-btn:hover {
+      opacity: 0.88;
+    }
+
+    .stamp-icon {
+      display: inline-block;
+      font-size: 28px;
+      margin-right: 10px;
+      vertical-align: middle;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1c1c1e;
+        --card: #2c2c2e;
+        --text-primary: #f2f2f7;
+        --text-secondary: #aeaeb2;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1><span class="stamp-icon">🛟</span>Support</h1>
+      <p class="subtitle">We're here to help with anything Stampd-related.</p>
+    </div>
+
+    <div class="section">
+      <h2>How do I add stamps?</h2>
+      <p>Tap the scan button and grant Stampd access to your Photo Library. Stampd reads the location metadata (EXIF data) embedded in your photos and automatically unlocks stamps for every country and city it detects.</p>
+    </div>
+
+    <div class="section">
+      <h2>Why aren't my photos being detected?</h2>
+      <p>Make sure your photos have location data enabled. Some photos taken with location services turned off won't contain GPS coordinates. You can check by opening a photo in the iOS Photos app and looking for a map pin in the details view.</p>
+    </div>
+
+    <div class="section">
+      <h2>Is my data private?</h2>
+      <p>Yes — completely. All photo scanning and location processing happens entirely on your device. Your photos and location history are never uploaded to any server. See our <a href="https://tanveersinghd.github.io/Stampd_privacy_policy/" style="color: var(--accent);">Privacy Policy</a> for full details.</p>
+    </div>
+
+    <div class="section">
+      <h2>How do I delete my data?</h2>
+      <p>Go to your Profile tab and tap "Delete Account." This immediately and permanently wipes all your stamps and settings from your device. There is no cloud backup — deletion is instant and complete.</p>
+    </div>
+
+    <div class="section">
+      <h2>A country or city wasn't recognized correctly</h2>
+      <p>Stampd uses geographic coordinate data to resolve locations. Occasionally, coordinates near borders or remote areas may resolve to a neighboring region. We're continuously improving our location data — please reach out and let us know so we can fix it.</p>
+    </div>
+
+    <div class="section">
+      <h2>Contact Us</h2>
+      <p>Have a question, found a bug, or want to share feedback? We'd love to hear from you.</p>
+      <a class="contact-btn" href="mailto:dry29929@gmail.com">Email Support</a>
+    </div>
+
+  </div>
+</body>
+</html>
